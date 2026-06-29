@@ -21,7 +21,7 @@ public class DBMain {
 
         IO.println("Iniciando adicao das transacoes no BD...");
         transactions.forEach(repository::save);
-
+        
         long endTimeSQL = System.nanoTime();
         IO.println("Tempo de inserção - SQL (ms): " + (endTimeSQL - starTimeSQL) / 1_000_000);
 
